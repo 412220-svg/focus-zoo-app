@@ -1,11 +1,20 @@
-# Sample Snack app
+# 🦁 Focus Zoo - 專注動物園
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+這是一款結合「番茄鐘」與「動物圖鑑收集」的專注 App。
+透過遊戲化的機制，讓你在專注學習或工作的同時，還能獲得有趣的動物冷知識！
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## ✨ 核心功能
+* **專注計時**：設定時間，保持專注來孵化動物蛋。
+* **生態圖鑑**：收錄 102 種動物，包含常見、稀有、傳說等級。
+* **冷知識學習**：每隻動物都附帶有趣的生物知識。
+* **雙語支援**：繁體中文 / English 介面切換。
+* **沈浸體驗**：支援深色模式 (Dark Mode) 與震動回饋。
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## 🛠️ 使用技術
+* React Native (Expo)
+* AsyncStorage (本地資料儲存)
+* Expo Haptics (觸覺回饋)
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
-
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## 📱 關於專案
+這是我高一資訊課的專案作品。
+利用 AI 協作開發，從創意發想到程式實作，探索科技如何輔助學習。
