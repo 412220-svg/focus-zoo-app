@@ -267,7 +267,7 @@ const PET_DATABASE = [
   {
     id: 'c5',
     emoji: '🐹',
-    name: { zh: '黃金倉鼠', en: 'Hamster' },
+    name: { zh: '倉鼠', en: 'Hamster' },
     rarity: { zh: '常見', en: 'Common' },
     desc: {
       zh: '頰囊彈性極佳，延伸範圍甚至能達臀部，可搬運體重 20% 的食物。',
@@ -281,7 +281,7 @@ const PET_DATABASE = [
   {
     id: 'c6',
     emoji: '🐇',
-    name: { zh: '家兔', en: 'Rabbit' },
+    name: { zh: '兔子', en: 'Rabbit' },
     rarity: { zh: '常見', en: 'Common' },
     desc: {
       zh: '為了更廣的視野，牠們不用轉頭就能看見背後的東西。',
@@ -295,7 +295,7 @@ const PET_DATABASE = [
   {
     id: 'c7',
     emoji: '🐢',
-    name: { zh: '巴西龜', en: 'Slider Turtle' },
+    name: { zh: '烏龜', en: 'Slider Turtle' },
     rarity: { zh: '常見', en: 'Common' },
     desc: {
       zh: '牠們有痛覺，龜殼上佈滿神經，能感覺到你的觸摸。',
@@ -309,7 +309,7 @@ const PET_DATABASE = [
   {
     id: 'c8',
     emoji: '🦜',
-    name: { zh: '虎皮鸚鵡', en: 'Parakeet' },
+    name: { zh: '鸚鵡', en: 'Parakeet' },
     rarity: { zh: '常見', en: 'Common' },
     desc: {
       zh: '能看見人類看不見的紫外線，以此判斷伴侶的羽毛是否健康。',
@@ -440,7 +440,7 @@ const PET_DATABASE = [
   {
     id: 'c18',
     emoji: '🐖',
-    name: { zh: '小豬', en: 'Piglet' },
+    name: { zh: '豬', en: 'Piglet' },
     rarity: { zh: '常見', en: 'Common' },
     desc: {
       zh: '其實非常愛乾淨，會在泥漿打滾是因為沒有汗腺，需要散熱。',
@@ -577,7 +577,7 @@ const PET_DATABASE = [
   {
     id: 'c28',
     emoji: '🐀',
-    name: { zh: '溝鼠', en: 'Rat' },
+    name: { zh: '老鼠', en: 'Rat' },
     rarity: { zh: '常見', en: 'Common' },
     desc: {
       zh: '當牠們被搔癢或玩耍時，會發出人類聽不到的超音波「笑聲」。',
@@ -591,7 +591,7 @@ const PET_DATABASE = [
   {
     id: 'c29',
     emoji: '🐁',
-    name: { zh: '小白鼠', en: 'Mouse' },
+    name: { zh: '小鼠', en: 'Mouse' },
     rarity: { zh: '常見', en: 'Common' },
     desc: {
       zh: '鬍鬚以每秒 25 次頻率擺動，在大腦中建立環境的 3D 地圖。',
@@ -3421,3 +3421,4 @@ const styles = StyleSheet.create({
   rankRowTitle: { fontSize: 16, marginBottom: 4 },
   rankRowDesc: { fontSize: 12 },
 });
+
